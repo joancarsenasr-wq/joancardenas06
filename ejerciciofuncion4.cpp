@@ -3,14 +3,13 @@ Ejercicio 4 — Intercambio de dos números
 Autor: Joan Cardenas
 Fecha: 16 marzo 2026
 
-Desarrolla un programa que permita ingresar dos números enteros y luego
-intercambiar sus valores usando una función.
+Desarrolla un programa que permita ingresar dos números enteros y luego intercambiar sus valores usando una función.
 
 El programa debe:
 
-• mostrar los valores antes del intercambio,
-• realizar el intercambio usando una función,
-• mostrar los valores después del intercambio.
+• mostrar los valores antes del intercambio
+• realizar el intercambio usando una función
+• mostrar los valores después del intercambio
 
 */
 

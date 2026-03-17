@@ -4,11 +4,13 @@ Autor: Joan Cardenas
 Fecha: 16 marzo 2026
 
 Desarrolla un programa que permita ingresar la base y la altura de un rectángulo.
+
 Usa funciones para:
 
-• leer los datos,
-• calcular el área,
-• mostrar el resultado.
+• leer los datos
+• calcular el área
+• mostrar el resultado
+
 El programa debe trabajar con valores reales si el usuario ingresa decimal.
 
 */

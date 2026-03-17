@@ -3,12 +3,10 @@ Ejercicio 5 — Contador actualizado con referencia
 Autor: Joan Cardenas
 Fecha: 16 marzo 2026
 
-Desarrolla un programa que pida al usuario un número entero positivo n y luego
-incremente un contador desde 0 hasta n, usando una función que actualice el valor
-del contador.
+Desarrolla un programa que pida al usuario un número entero positivo n y luego incremente un contador desde 0 hasta n, usando una función que actualice el valor del contador.
 
-El objetivo es que practiques el uso de paso por referencia para modificar una
-variable desde una función.
+El objetivo es que practiques el uso de paso por referencia para modificar una variable desde una función.
+
 El programa debe mostrar el valor del contador en cada incremento.
 
 */
